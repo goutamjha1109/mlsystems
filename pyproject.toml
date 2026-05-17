@@ -1,0 +1,11 @@
+[project]
+name = ""
+version = "0.1.0"
+
+[tool.ruff]
+line-length = 120
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.black]
+line-length =  120
